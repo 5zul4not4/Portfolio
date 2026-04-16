@@ -4,8 +4,8 @@ const Contact = () => {
   const contactLinks = [
     {
       name: 'Email',
-      value: 'faizul.hasan@email.com',
-      href: 'mailto:faizul.hasan@email.com',
+      value: 'faizulha2003@gmail.com',
+      href: 'mailto:faizulha2003@gmail.com',
       icon: Mail,
       color: 'text-red-400',
       bgColor: 'bg-red-500/10',
@@ -13,7 +13,7 @@ const Contact = () => {
     {
       name: 'GitHub',
       value: 'github.com/faizul-hasan',
-      href: 'https://github.com/faizul-hasan',
+      href: 'https://github.com/5zul4not4/',
       icon: Github,
       color: 'text-gray-300',
       bgColor: 'bg-gray-500/10',
@@ -21,7 +21,7 @@ const Contact = () => {
     {
       name: 'LinkedIn',
       value: 'linkedin.com/in/faizul-hasan',
-      href: 'https://linkedin.com/in/faizul-hasan',
+      href: 'https://www.linkedin.com/in/faizul-hasan-n-375375239/',
       icon: Linkedin,
       color: 'text-blue-400',
       bgColor: 'bg-blue-500/10',
@@ -62,7 +62,7 @@ const Contact = () => {
         
         <div className="text-center">
           <a
-            href="mailto:faizul.hasan@email.com"
+            href="mailto:faizulha2003@gmail.com"
             className="inline-flex items-center gap-2 btn-primary"
           >
             <Send size={18} />
